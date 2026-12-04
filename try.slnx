@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MathCakculator/MathCakculator.vcxproj" Id="1954bad0-e108-4795-9d09-f309a0b12566" />
+  <Project Path="try/try.vcxproj" Id="81e0ed30-125d-43bd-a2a9-15fb856aaeaf" />
+  <Project Path="二次函数/二次函数.vcxproj" Id="9378dce7-4545-4e67-b826-ea49a3af3ce9" />
+</Solution>
